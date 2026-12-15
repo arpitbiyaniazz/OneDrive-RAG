@@ -9,7 +9,7 @@
 # Free web services sleep after 15 minutes without traffic; the first request then takes about a minute.
 services:
   - type: web
-    name: rag-api-yourname
+    name: rag-api-arpitbiyaniaz
     runtime: docker
     plan: free
     region: singapore              # keep it in the same region as the Neon database
@@ -94,7 +94,7 @@ services:
         value: "false"
 
   - type: web
-    name: rag-web-yourname
+    name: rag-web-arpitbiyaniaz
     runtime: static
     rootDir: frontend
     buildCommand: npm ci && npm run build
