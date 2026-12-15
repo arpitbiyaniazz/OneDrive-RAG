@@ -9,7 +9,7 @@
 # Free web services sleep after 15 minutes without traffic; the first request then takes about a minute.
 services:
   - type: web
-    name: rag-api-arpitbiyaniaz
+    name: onedrive-arpitbiyaniaz
     runtime: docker
     plan: free
     region: singapore              # keep it in the same region as the Neon database
@@ -94,7 +94,7 @@ services:
         value: "false"
 
   - type: web
-    name: rag-web-arpitbiyaniaz
+    name: one-drive-arpitbiyaniaz
     runtime: static
     rootDir: frontend
     buildCommand: npm ci && npm run build
@@ -125,7 +125,7 @@ services:
       # connect-src must name the API's exact address (change it if Render gives the API another one).
       - path: /*
         name: Content-Security-Policy
-        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://rag-api-arpitbiyaniaz-acff.onrender.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://onedrive-arpitbiyaniaz.onrender.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=31536000, immutable
