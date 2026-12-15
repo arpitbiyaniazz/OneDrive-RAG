@@ -84,7 +84,6 @@ services:
       # https://rag-web-yourname.onrender.com/auth/google/callback (also an authorized redirect URI in Google Cloud)
       - key: GOOGLE_REDIRECT_URI
         sync: false
-        value: https://rag-web-arpitbiyaniaz-acff.onrender.com/auth/google/callback
       - key: DEV_MOCK_ONEDRIVE
         value: "false"
       - key: DEV_MOCK_GDRIVE
@@ -106,7 +105,7 @@ services:
       # changing it use "Save, rebuild, and deploy").
       - key: VITE_API_BASE_URL
         sync: false
-        value: https://rag-api-arpitbiyaniaz-acff.onrender.com/api
+
     routes:
       # The app's own pages (including the Google sign-in callback) are all index.html. Existing files
       # such as /assets/*.js are served as they are.
